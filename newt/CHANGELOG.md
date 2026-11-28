@@ -1,7 +1,5 @@
 ## What's Changed
-* feat(newt): modernize addon wrapper for 1.19.x by @phil-lipp in https://github.com/phil-lipp/hass-addon-newt/pull/19
+* Bump Newt to 1.20.1 by @github-actions[bot] in https://github.com/phil-lipp/hass-addon-newt/pull/20
 
-## New Contributors
-* @phil-lipp made their first contribution in https://github.com/phil-lipp/hass-addon-newt/pull/19
 
-**Full Changelog**: https://github.com/phil-lipp/hass-addon-newt/compare/1.19.0-1...1.19.0-2
+**Full Changelog**: https://github.com/phil-lipp/hass-addon-newt/compare/1.19.0-2...1.20.1-1
