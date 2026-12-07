@@ -7,14 +7,14 @@ LABEL org.opencontainers.image.source=https://github.com/phil-lipp/hass-addon-ne
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Setup base
-ARG NEWT_VERSION="1.21.0"
+ARG NEWT_VERSION="1.22.0"
 # SHA256 checksums for NEWT_VERSION above. Must be updated together with NEWT_VERSION.
 # Fetch them with:
 #   for a in amd64 arm64; do printf '%s ' "$a"; \
 #     curl -sL "https://github.com/fosrl/newt/releases/download/${NEWT_VERSION}/newt_linux_$a" \
 #     | sha256sum | cut -d' ' -f1; done
-ARG NEWT_SHA256_AMD64="a97491ec6ad1040feb63536725a40511c8902cfbfa4eb09163d056e3cf248e31"
-ARG NEWT_SHA256_ARM64="70288c913c100be8ed9dba02514084a5d4b580ea39a55b8683352fb1bf78f6c0"
+ARG NEWT_SHA256_AMD64="0ed1f6d33ad49048932627272fcd58832c4b0e8578863554298069e8b4635b0e"
+ARG NEWT_SHA256_ARM64="d9d5897dcbd0d9b7b4e1b1b8c5993cf3b31b9d7e9bea9e69532395955ed4921f"
 ENV HEALTH_FILE=/tmp/healthy
 
 ARG BUILD_ARCH
